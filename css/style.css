@@ -435,3 +435,5 @@ tr.unnumbered td { color: var(--muted); }
 .catalog-table tbody th { border-bottom: 1px solid var(--border); font-weight: 500; text-align: left; }
 .pressings td:nth-child(2) { white-space: nowrap; }
 @media (max-width: 640px) { .catalog-grid { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 1rem; } }
+
+.catalog-status { font-size: 0.8em; text-transform: uppercase; letter-spacing: 0.05em; opacity: 0.7; }
