@@ -6,6 +6,7 @@
   --accent: #1d70c7;        /* brand Primary — WCAG AA on white */
   --accent-light: #67abe4;  /* brand Light — WCAG AA on black */
   --muted: #666;
+  --deleted: #c62828;       /* red, WCAG AA on white (5.6:1) */
   --border: #e0e0e0;
   --card-bg: #fff;
   --cover-bg: #1a1a1a;
@@ -436,4 +437,6 @@ tr.unnumbered td { color: var(--muted); }
 .pressings td:nth-child(2) { white-space: nowrap; }
 @media (max-width: 640px) { .catalog-grid { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 1rem; } }
 
-.catalog-status { font-size: 0.8em; text-transform: uppercase; letter-spacing: 0.05em; opacity: 0.7; }
+/* deleted albums: a red DELETED at the top of the record, and on tiles and table rows */
+.catalog-status { font-size: 0.8em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--deleted); }
+.release-deleted { margin: 0 0 1rem; font-size: 1.5rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; color: var(--deleted); }
